@@ -1,6 +1,14 @@
 {
-  "last_candle": "2026-12-18T01:30:00+00:00",
-  "position": null,
-  "entries": {},
+  "last_candle": "2026-12-18T07:00:00+00:00",
+  "position": {
+    "side": "SELL",
+    "entry": 3669.867,
+    "sl": 3675.719703929163,
+    "tp": 3652.3088882125116,
+    "held": 0
+  },
+  "entries": {
+    "2026-12-18": 1
+  },
   "bar_counter": 0
 }
